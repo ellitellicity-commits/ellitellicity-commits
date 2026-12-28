@@ -95,9 +95,9 @@ Pick a planet and I'll take you there. Or keep scrolling and ride along.
 
 <a href="https://github.com/ellitellicity-commits/V.A.U.L.T"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/vault-still.webp"><img src="assets/vault.webp" align="right" width="36%" alt="A round blue space station with a brass vault door"></picture></a>
 
-### Your Bets Have a Tell.
+### Dirty Money Leaves Fingerprints.
 
-**[V.A.U.L.T.](https://github.com/ellitellicity-commits/V.A.U.L.T)** watches for strange betting behaviour, puts the riskiest cases at the top of one queue, and explains every flag in plain language. Built for the OLG challenge at ThunderHacks II 2026 with [Jacob McGuire](https://github.com/JacobMMMcguire) and [Sidneneyyy](https://github.com/Sidneneyyy).
+**[V.A.U.L.T.](https://github.com/ellitellicity-commits/V.A.U.L.T)** hunts for signs of money laundering, puts the riskiest cases at the top of one queue, and explains every flag in plain language. Built at ThunderHacks II 2026 with [Jacob McGuire](https://github.com/JacobMMMcguire) and [Sidneneyyy](https://github.com/Sidneneyyy).
 
 **[Crack It Open](https://github.com/ellitellicity-commits/V.A.U.L.T)**
 
@@ -105,10 +105,10 @@ Pick a planet and I'll take you there. Or keep scrolling and ride along.
 <summary><b>Open the Mission Log</b></summary>
 <br>
 
-- Every player gets a score from 0 to 100, with the evidence behind it.
-- It compares people with their own history, not just with everyone else.
+- Every account gets a score from 0 to 100, with the evidence behind it.
+- It compares each account with its own history, not just with everyone else.
 - Rules, clustering, an Isolation Forest and gradient boosting with SHAP all feed the score.
-- All the data is synthetic. No real players were watched.
+- All the data is synthetic. No real people were watched.
 
 </details>
 
@@ -180,7 +180,7 @@ Older missions that are still sending signals home:
 
   [Visit the Airlock (Sign-In Page Only)](https://retainiq-thunderhacks-2026.vercel.app/)
 
-- **Ascent: Greed Is Gravity.** Launch the rocket, watch the multiplier climb, eject before it explodes. CBN Note challenge winner at ThunderHacks II, same crew as V.A.U.L.T.
+- **Ascent: Eject or Explode.** Launch the rocket, climb as high as you dare, and get out before it blows. CBN Note challenge winner at ThunderHacks II, same crew as V.A.U.L.T.
 
   [Code](https://github.com/JacobMMMcguire/CBNCrashGame)
 
