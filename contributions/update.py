@@ -37,6 +37,10 @@ def fetch():
     for year in ask("query($login:String!){user(login:$login){%s}}" % parts).values():
         for w in year["contributionCalendar"]["weeks"]:
             days.update({d["date"]: d["contributionCount"] for d in w["contributionDays"] if d["date"] <= today})
+    # GitHub leaves out a new year until its first contribution, so fill recent days from the last-year view
+    for w in weeks:
+        for date, count in w:
+            days.setdefault(date, count)
     return dict(sorted(days.items())), weeks
 
 
