@@ -172,21 +172,53 @@ The scanner only picked up one word: **Runonrise**.
 
 ## Still in Orbit
 
-<a href="https://retainiq-thunderhacks-2026.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/satellite-still.webp"><img src="assets/satellite.webp" align="right" width="36%" alt="A golden toy satellite"></picture></a>
+Two older missions that never stopped sending signals home. Both came back with a trophy.
 
-Older missions that are still sending signals home:
+<a href="https://retainiq-thunderhacks-2026.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/satellite-still.webp"><img src="assets/satellite.webp" align="left" width="36%" alt="A golden toy satellite sending out radio pulses"></picture></a>
 
-- **RetainIQ: Catch the Goodbye Before It Happens.** Spots customers who are about to leave. Gold Sponsor Challenge winner at ThunderHacks 2026, built with [Rishav Bawa](https://github.com/KleinRB) and [Joel Saji Varghese](https://github.com/joel662).
+### RetainIQ: Catch the Goodbye Before It Happens.
 
-  [Visit the Airlock (Sign-In Page Only)](https://retainiq-thunderhacks-2026.vercel.app/)
+**Gold Sponsor Challenge Winner, ThunderHacks 2026**
 
-- **Ascent: Eject or Explode.** Launch the rocket, climb as high as you dare, and get out before it blows. CBN Note challenge winner at ThunderHacks II, same crew as V.A.U.L.T.
+Customers rarely say they're leaving. RetainIQ spots who's drifting away, then drafts a personal message to win them back while there's still time.
 
-  [Code](https://github.com/JacobMMMcguire/CBNCrashGame)
+Built with [Rishav Bawa](https://github.com/KleinRB) and [Joel Saji Varghese](https://github.com/joel662).
 
-- **Forest You Forgot: Every Mistake Grows a Tree.** You're a squirrel, and every acorn you forget becomes an oak. Game Jam winner at ThunderHacks II, same crew again.
+**[Visit the Airlock (Sign-In Page Only)](https://retainiq-thunderhacks-2026.vercel.app/)**
 
-  [Code](https://github.com/Sidneneyyy/Game-Jam)
+<details>
+<summary><b>Open the Mission Log</b></summary>
+<br>
+
+- Made for businesses that sell subscriptions to other businesses.
+- Every subscriber gets a risk score, so you know who to call first.
+- This is where Runonrise began. Look at that comet again.
+
+</details>
+
+<br clear="all">
+
+<a href="https://github.com/Sidneneyyy/Game-Jam"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/forest-still.webp"><img src="assets/forest.webp" align="right" width="36%" alt="A red squirrel carrying an acorn, running on a small round world split into spring, summer, autumn and winter"></picture></a>
+
+### Forest You Forgot: Every Mistake Grows a Tree.
+
+**Game Jam Winner, ThunderHacks II 2026**
+
+You're a red squirrel with one job: bury enough acorns to survive the winter. You'll forget where you put some. Next spring, every one you forgot is an oak.
+
+Built with [Jacob McGuire](https://github.com/JacobMMMcguire) and [Sidneneyyy](https://github.com/Sidneneyyy).
+
+**[Code](https://github.com/Sidneneyyy/Game-Jam)**
+
+<details>
+<summary><b>Open the Mission Log</b></summary>
+<br>
+
+- The theme was Four Seasons, so the whole park changes around you.
+- Made in Godot. You can sprint, climb trees, hide in burrows and carry acorns in your cheeks.
+- Real squirrels plant forests this way, by forgetting.
+
+</details>
 
 <br clear="all">
 
