@@ -1,8 +1,10 @@
 <img src="assets/launch.svg" width="100%" alt="Ellison Naz. CS Student, ML Researcher and Part-Time Planet Builder. A toy rocket circles the name among small planets.">
 
+<p align="center"><b><a href="#step-5-next-landing-hawaii">Research Accepted at PSB 2027</a></b> · <b><a href="#retainiq-catch-the-goodbye-before-it-happens">Gold Sponsor Challenge Winner</a></b> · <b><a href="#forest-you-forgot-every-mistake-grows-a-tree">Game Jam Winner</a></b></p>
+
 ## Captain's Log
 
-<a href="#star-map"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/astro-still.webp"><img src="assets/astro.webp" align="right" width="36%" alt="A toy astronaut waving"></picture></a>
+<a href="#star-map"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/astro-still.webp"><source type="image/avif" srcset="assets/astro.avif"><img src="assets/astro.webp" align="right" width="36%" alt="A toy astronaut waving"></picture></a>
 
 There's a framed astronaut on the wall above my bed. One night it climbed out, borrowed a rocket, and went to visit everything I've ever built.
 
@@ -20,7 +22,7 @@ Pick a planet and I'll take you there. Or keep scrolling and ride along.
 
 ## Step 1: Home Planet
 
-<a href="https://ellison-naz.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/home-still.webp"><img src="assets/home.webp" align="left" width="36%" alt="A small green planet with a cosy house and cherry trees"></picture></a>
+<a href="https://ellison-naz.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/home-still.webp"><source type="image/avif" srcset="assets/home.avif"><img src="assets/home.webp" align="left" width="36%" alt="A small green planet with a cosy house and cherry trees"></picture></a>
 
 ### My Résumé Has a Front Door.
 
@@ -44,7 +46,7 @@ Pick a planet and I'll take you there. Or keep scrolling and ride along.
 
 ## Step 2: Stadium Planet
 
-<a href="https://world-cup-2026-analytics-xi.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/golazo-still.webp"><img src="assets/golazo.webp" align="right" width="36%" alt="A striped green planet with a football stadium on top and a football in orbit"></picture></a>
+<a href="https://world-cup-2026-analytics-xi.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/golazo-still.webp"><source type="image/avif" srcset="assets/golazo.avif"><img src="assets/golazo.webp" align="right" width="36%" alt="A striped green planet with a football stadium on top and a football in orbit"></picture></a>
 
 ### I Played the World Cup 10,000 Times.
 
@@ -69,7 +71,7 @@ Pick a planet and I'll take you there. Or keep scrolling and ride along.
 
 ## Step 3: The Sleepy Moon
 
-<a href="https://github.com/ellitellicity-commits/PomodoroCritter"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/critter-still.webp"><img src="assets/critter.webp" align="left" width="36%" alt="A smiling pink moon wearing a ninja headband, with a tomato in orbit"></picture></a>
+<a href="https://github.com/ellitellicity-commits/PomodoroCritter"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/critter-still.webp"><source type="image/avif" srcset="assets/critter.avif"><img src="assets/critter.webp" align="left" width="36%" alt="A smiling pink moon wearing a ninja headband, with a tomato in orbit"></picture></a>
 
 ### Slack Off and It Stays Asleep.
 
@@ -93,7 +95,7 @@ Pick a planet and I'll take you there. Or keep scrolling and ride along.
 
 ## Step 4: Vault Station
 
-<a href="https://github.com/ellitellicity-commits/V.A.U.L.T"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/vault-still.webp"><img src="assets/vault.webp" align="right" width="36%" alt="A round blue space station with a brass vault door"></picture></a>
+<a href="https://github.com/ellitellicity-commits/V.A.U.L.T"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/vault-still.webp"><source type="image/avif" srcset="assets/vault.avif"><img src="assets/vault.webp" align="right" width="36%" alt="A round blue space station with a brass vault door"></picture></a>
 
 ### Dirty Money Leaves Fingerprints.
 
@@ -118,7 +120,7 @@ Pick a planet and I'll take you there. Or keep scrolling and ride along.
 
 ## Step 5: Next Landing, Hawaii!
 
-<a href="https://github.com/ellitellicity-commits/GraphTCR-Mamba-Manuscript"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hawaii-still.webp"><img src="assets/hawaii.webp" align="left" width="36%" alt="An ocean planet with a volcano, palm trees and a research poster on the beach"></picture></a>
+<a href="https://github.com/ellitellicity-commits/GraphTCR-Mamba-Manuscript"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hawaii-still.webp"><source type="image/avif" srcset="assets/hawaii.avif"><img src="assets/hawaii.webp" align="left" width="36%" alt="An ocean planet with a volcano, palm trees and a research poster on the beach"></picture></a>
 
 ### Every Immune Cell Has a Nemesis.
 
@@ -150,7 +152,7 @@ Pick a planet and I'll take you there. Or keep scrolling and ride along.
 
 ## Step 6: Unidentified Comet
 
-<a href="comet.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/comet-still.webp"><img src="assets/comet.webp" align="right" width="36%" alt="A dark comet with glowing cracks, three sail-shaped crystals and a bright tail"></picture></a>
+<a href="comet.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/comet-still.webp"><source type="image/avif" srcset="assets/comet.avif"><img src="assets/comet.webp" align="right" width="36%" alt="A dark comet with glowing cracks, three sail-shaped crystals and a bright tail"></picture></a>
 
 ### It Knows Who's About to Leave.
 
@@ -174,7 +176,7 @@ The scanner only picked up one word: **Runonrise**.
 
 Two older missions that never stopped sending signals home. Both came back with a trophy.
 
-<a href="https://retainiq-thunderhacks-2026.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/satellite-still.webp"><img src="assets/satellite.webp" align="left" width="36%" alt="A golden toy satellite sending out radio pulses"></picture></a>
+<a href="https://retainiq-thunderhacks-2026.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/satellite-still.webp"><source type="image/avif" srcset="assets/satellite.avif"><img src="assets/satellite.webp" align="left" width="36%" alt="A golden toy satellite sending out radio pulses"></picture></a>
 
 ### RetainIQ: Catch the Goodbye Before It Happens.
 
@@ -198,7 +200,7 @@ Built with [Rishav Bawa](https://github.com/KleinRB) and [Joel Saji Varghese](ht
 
 <br clear="all">
 
-<a href="https://github.com/Sidneneyyy/Game-Jam"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/forest-still.webp"><img src="assets/forest.webp" align="right" width="36%" alt="A red squirrel carrying an acorn, running on a small round world split into spring, summer, autumn and winter"></picture></a>
+<a href="https://github.com/Sidneneyyy/Game-Jam"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/forest-still.webp"><source type="image/avif" srcset="assets/forest.avif"><img src="assets/forest.webp" align="right" width="36%" alt="A red squirrel carrying an acorn, running on a small round world split into spring, summer, autumn and winter"></picture></a>
 
 ### Forest You Forgot: Every Mistake Grows a Tree.
 
